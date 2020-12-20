@@ -1,1 +1,1 @@
->>
+![footer](https://github.com/MartinNohr/MagicImageWand/blob/main/ImageWandPacks/source%20images/Misc/MagicImageWandGrafiti.png)

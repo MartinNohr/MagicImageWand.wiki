@@ -1,2 +1,2 @@
 # Operation and Construction
-There is a MS Word file (docx) on the main page (code) that contains all the details of building and running the Magic Image Wand. Please refer to that file. Please create an issue if there are errors or if descriptions need to be improved.
+There is an MS Word file (docx) on the main page (code) that contains all the details of building and running the Magic Image Wand. Feel free to create an issue if there are errors or if descriptions need to be improved.
